@@ -16,11 +16,11 @@
 ---
 
 ## 📸Picture
-<img src="https://github.com/Mr-B1nary/WeatherApp/blob/main/Screenshot%202026-07-21%20192644.png" align="center">
+<img  src="https://github.com/Mr-B1nary/WeatherApp/blob/main/Screenshot%202026-07-21%20192644.png" height=500>
 
 
 ---
-
+<br>
 ## 📖 ABOUT
 
 > **WeatherApp** is a sleek Python-based command-line tool that fetches real-time weather data for any city worldwide. Just enter a location, and get instant updates on temperature, humidity, wind speed, and conditions — perfect for planning your day or feeding your curiosity about global weather patterns.
