@@ -15,9 +15,10 @@
 
 ---
 
-## 🌐Picture
+## 📸Picture
+<img src="https://github.com/Mr-B1nary/WeatherApp/blob/main/Screenshot%202026-07-21%20192644.png" align="center">
 
-<img src="">
+
 ---
 
 ## 📖 ABOUT
@@ -76,3 +77,4 @@ python WeatherApp.py
 
 ⭐ If you like this project, give it a star⭐<br>
 [![GitHub stars](https://img.shields.io/github/stars/Mr-B1nary/Timer?style=for-the-badge&logo=github&color=yellow)](https://github.com/Mr-B1nary/Timer/stargazers)
+</div>
