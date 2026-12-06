@@ -78,17 +78,4 @@ python WeatherApp.py
 ⭐ If you like this project, give it a star⭐<br>
 [![GitHub stars](https://img.shields.io/github/stars/Mr-B1nary/Timer?style=for-the-badge&logo=github&color=yellow)](https://github.com/Mr-B1nary/Timer/stargazers)
 </div>
-# 1. پشتیبان‌گیری از فایل پیکربندی قدیمی (اختیاری اما توصیه می‌شود)
-sudo cp /etc/apt/sources.list.d/kali.sources /etc/apt/sources.list.d/kali.sources.bak
 
-# 2. نوشتن آینه آلمان با فرمت جدید (مطابق با نسخه 2026.3)
-sudo tee /etc/apt/sources.list.d/kali.sources > /dev/null <<'EOF'
-Types: deb
-URIs: http://ftp.halifax.rwth-aachen.de/kali/
-Suites: kali-rolling
-Components: main contrib non-free non-free-firmware
-Signed-By: /usr/share/keyrings/kali-archive-keyring.gpg
-EOF
-
-# 3. به‌روزرسانی
-sudo apt update
